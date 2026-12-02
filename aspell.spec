@@ -12,12 +12,12 @@ Version:	0.60.8.3
 Release:	1.%{beta}.1
 Source0:	ftp://alpha.gnu.org/gnu/aspell/%{name}-%{version}-%{beta}.tar.gz
 %else
-Release:	1
+Release:	2
 Source0:	ftp://ftp.gnu.org/gnu/aspell/%{name}-%{version}.tar.gz
 %endif
 Group:		Text tools
 License:	LGPL
-Url:		https://aspell.net/
+Url:		https://github.com/GNUAspell/aspell
 Suggests:	aspell-dictionary
 BuildRequires:	slibtool
 BuildRequires:	autoconf
